@@ -11,7 +11,6 @@ class Stats
         int n = d.Length;
         double mean = d.Average();
         double variance = d.Average(x => Math.Pow(x - mean, 2));
-
         Console.WriteLine($"n       = {n}");
         Console.WriteLine($"Mean    = {mean:F4}");
         Console.WriteLine($"Mode    = {Mode()}");
